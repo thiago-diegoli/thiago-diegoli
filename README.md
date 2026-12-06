@@ -7,7 +7,7 @@
 </div>
 <div align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="spinner-mobile.svg?v=c0df4ba9">
-    <img alt="Thiago Diegoli · Full Stack Developer A Claude Code terminal. Prompts like &quot;migrate it all to microservices&quot;, &quot;fix prod on a friday&quot;, &quot;estimate this task&quot; are sent; the spinner cycles through made-up verbs until the usage limit hits, then it all rewinds like a VHS tape and the next prompt is typed" src="spinner.svg?v=c0df4ba9" width="100%">
+    <source media="(max-width: 600px)" srcset="spinner-mobile.svg?v=dc435692">
+    <img alt="Thiago Diegoli · Full Stack Developer A Claude Code terminal. Prompts like &quot;read every book on my shelf&quot;, &quot;speedrun this game for me&quot;, &quot;install arch for my grandma&quot; are sent; the spinner cycles through made-up verbs until the usage limit hits, then it all rewinds like a VHS tape and the next prompt is typed" src="spinner.svg?v=dc435692" width="100%">
   </picture>
 </div>
